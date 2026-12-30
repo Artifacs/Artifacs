@@ -12,7 +12,7 @@ Hello World!, I'm Lester 👋
 ---
 
 🔧 Tech Stack
-- 💻 Languages: Python, Java, HTML/CSS, JavaScript (more soon!)
+- 💻 Languages: Python, Java, 
 - 🔨 Tools: Git, GitHub, Notion, ChatGPT, n8n, Microsoft Acces, Github-Copilot
 
 ---
